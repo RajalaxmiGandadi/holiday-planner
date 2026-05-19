@@ -12,4 +12,5 @@ WORKDIR /app
 # Copy the executable jar (ignoring the 'plain' jar)
 COPY --from=build /app/build/libs/*[!p][!l][!a][!i][!n].jar app.jar
 EXPOSE 8080
-ENTRYPOINT ["java", "-Dserver.port=${PORT:-8080}", "-jar", "app.jar"]
+ENTRYPOINT ["sh", "-c", "java -Dserver.port=${PORT:-8080} -jar app.jar"]
+
