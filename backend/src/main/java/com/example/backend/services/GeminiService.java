@@ -24,7 +24,6 @@ public class GeminiService {
 
     private static final String BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models/";
     private static final String[] MODELS = {
-        "gemini-3-flash-preview",
         "gemini-2.5-flash",
         "gemini-2.0-flash",
         "gemini-1.5-flash"
