@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
-import { MapPin, Calendar, Users, Sparkles, Navigation, Wallet } from "lucide-react";
+import { useNavigate, Link } from "react-router-dom";
+import { MapPin, Calendar, Users, Sparkles, Navigation, Wallet, ArrowLeft } from "lucide-react";
 
 export default function Dashboard() {
   const navigate = useNavigate();
@@ -35,6 +35,16 @@ export default function Dashboard() {
       <div className="absolute -bottom-8 left-20 w-96 h-96 bg-indigo-300 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-4000"></div>
 
       <div className="relative w-full max-w-3xl bg-white/70 backdrop-blur-xl border border-white/40 shadow-2xl rounded-3xl p-8 sm:p-12">
+        <div className="mb-6">
+          <Link
+            to="/"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-indigo-600 hover:text-indigo-800 transition-colors"
+          >
+            <ArrowLeft size={16} />
+            <span>Back to Portfolio Hub</span>
+          </Link>
+        </div>
+
         <div className="text-center mb-10">
           <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600 tracking-tight">
             Design Your Dream Getaway

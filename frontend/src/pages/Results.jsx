@@ -57,7 +57,11 @@ export default function Results() {
       <header className="bg-white border-b border-slate-200 sticky top-0 z-40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           <div className="flex items-center gap-4">
-            <button onClick={() => navigate("/")} className="p-2 hover:bg-slate-100 rounded-full transition-colors">
+            <button
+              onClick={() => navigate("/planner")}
+              className="p-2 hover:bg-slate-100 rounded-full transition-colors"
+              title="Back to Search Form"
+            >
               <ArrowLeft size={24} className="text-slate-600" />
             </button>
             <div>
@@ -66,6 +70,14 @@ export default function Results() {
             </div>
           </div>
 
+          <div className="flex items-center gap-3">
+            <button
+              onClick={() => navigate("/")}
+              className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors"
+            >
+              Portfolio Hub
+            </button>
+          </div>
         </div>
       </header>
 
